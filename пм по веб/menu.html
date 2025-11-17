@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меню - SweetLife</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">SweetLife</a>
+                
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link">Главная</a></li>
+                        <li><a href="menu.html" class="nav-link active">Меню</a></li>
+                        <li><a href="about.html" class="nav-link">О нас</a></li>
+                        <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+                    </ul>
+                </nav>
+                
+                <button class="menu-toggle" aria-label="Открыть меню">
+                    <span class="menu-toggle-line"></span>
+                    <span class="menu-toggle-line"></span>
+                    <span class="menu-toggle-line"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="menu-section">
+            <div class="container">
+                <h1 class="section-title">Наше меню</h1>
+                
+                <div class="menu-filters">
+                    <button class="filter-btn active" data-filter="all">Все</button>
+                    <button class="filter-btn" data-filter="desserts">Десерты</button>
+                    <button class="filter-btn" data-filter="drinks">Напитки</button>
+                    <button class="filter-btn" data-filter="breakfast">Завтраки</button>
+                </div>
+
+                <div class="menu-grid">
+                    <article class="menu-item" data-category="desserts">
+                        <div class="menu-item-image">
+                            <picture>
+                                <source srcset="img/dishes/tiramisu.webp" type="image/webp">
+                                <img src="img/dishes/tiramisu.jpg" alt="Тирамису" width="280" height="200">
+                            </picture>
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Тирамису</h3>
+                            <p>Кофейный десерт с сыром маскарпоне</p>
+                            <div class="card-price">350 ₽</div>
+                        </div>
+                    </article>
+                    
+                    <article class="menu-item" data-category="drinks">
+                        <div class="menu-item-image">
+                            <picture>
+                                <source srcset="img/dishes/latte.webp" type="image/webp">
+                                <img src="img/dishes/latte.jpg" alt="Латте" width="280" height="200">
+                            </picture>
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Латте</h3>
+                            <p>На основе эспрессо и молока</p>
+                            <div class="card-price">250 ₽</div>
+                        </div>
+                    </article>
+                    
+                    <article class="menu-item" data-category="desserts">
+                        <div class="menu-item-image">
+                            <picture>
+                                <source srcset="img/dishes/cheesecake.webp" type="image/webp">
+                                <img src="img/dishes/cheesecake.jpg" alt="Чизкейк" width="280" height="200">
+                            </picture>
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Чизкейк Нью-Йорк</h3>
+                            <p>Классический чизкейк с ягодным соусом</p>
+                            <div class="card-price">320 ₽</div>
+                        </div>
+                    </article>
+                    
+                    <article class="menu-item" data-category="breakfast">
+                        <div class="menu-item-image">
+                            <picture>
+                                <source srcset="img/dishes/pancakes.webp" type="image/webp">
+                                <img src="img/dishes/pancakes.jpg" alt="Панкейки" width="280" height="200">
+                            </picture>
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Панкейки</h3>
+                            <p>С кленовым сиропом и свежими ягодами</p>
+                            <div class="card-price">280 ₽</div>
+                        </div>
+                    </article>
+                    
+                    <article class="menu-item" data-category="drinks">
+                        <div class="menu-item-image">
+                            <picture>
+                                <source srcset="img/dishes/cappuccino.webp" type="image/webp">
+                                <img src="img/dishes/cappuccino.jpg" alt="Капучино" width="280" height="200">
+                            </picture>
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Капучино</h3>
+                            <p>С воздушной молочной пенкой</p>
+                            <div class="card-price">280 ₽</div>
+                        </div>
+                    </article>
+                    
+                    <article class="menu-item" data-category="desserts">
+                        <div class="menu-item-image">
+                            <picture>
+                                <source srcset="img/dishes/macarons.webp" type="image/webp">
+                                <img src="img/dishes/macarons.jpg" alt="Макаруны" width="280" height="200">
+                            </picture>
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Макаруны</h3>
+                            <p>Ассорти из 6 штук разных вкусов</p>
+                            <div class="card-price">420 ₽</div>
+                        </div>
+                    </article>
+                    
+                    <article class="menu-item" data-category="breakfast">
+                        <div class="menu-item-image">
+                            <picture>
+                                <source srcset="img/dishes/omelette.webp" type="image/webp">
+                                <img src="img/dishes/omelette.jpg" alt="Омлет" width="280" height="200">
+                            </picture>
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Омлет с овощами</h3>
+                            <p>Свежие овощи и зелень</p>
+                            <div class="card-price">320 ₽</div>
+                        </div>
+                    </article>
+                    
+                    <article class="menu-item" data-category="drinks">
+                        <div class="menu-item-image">
+                            <picture>
+                                <source srcset="img/dishes/smoothie.webp" type="image/webp">
+                                <img src="img/dishes/smoothie.jpg" alt="Смузи" width="280" height="200">
+                            </picture>
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Ягодный смузи</h3>
+                            <p>Смесь свежих ягод и йогурта</p>
+                            <div class="card-price">290 ₽</div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3 class="footer-title">SweetLife Кафе</h3>
+                    <p>Ул. Кондитерская, 15</p>
+                    <p>Ежедневно 8:00-23:00</p>
+                    <p>+7 (495) 123-45-67</p>
+                </div>
+                
+                <div class="footer-social">
+                    <h4>Мы в соцсетях</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Instagram">Instagram</a>
+                        <a href="#" class="social-link" aria-label="Facebook">Facebook</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 SweetLife Кафе. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuToggle = document.querySelector('.menu-toggle');
+            const nav = document.querySelector('.nav');
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const menuItems = document.querySelectorAll('.menu-item');
+            
+            // Mobile menu
+            if (menuToggle && nav) {
+                menuToggle.addEventListener('click', function() {
+                    nav.classList.toggle('active');
+                    menuToggle.classList.toggle('active');
+                });
+                
+                const navLinks = document.querySelectorAll('.nav-link');
+                navLinks.forEach(link => {
+                    link.addEventListener('click', () => {
+                        nav.classList.remove('active');
+                        menuToggle.classList.remove('active');
+                    });
+                });
+            }
+            
+            // Filter functionality
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Remove active class from all buttons
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    // Add active class to clicked button
+                    btn.classList.add('active');
+                    
+                    const filter = btn.getAttribute('data-filter');
+                    
+                    menuItems.forEach(item => {
+                        if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                            item.style.display = 'block';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SweetLife - Главная</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">SweetLife</a>
+                
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link active">Главная</a></li>
+                        <li><a href="menu.html" class="nav-link">Меню</a></li>
+                        <li><a href="about.html" class="nav-link">О нас</a></li>
+                        <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+                    </ul>
+                </nav>
+                
+                <button class="menu-toggle" aria-label="Открыть меню">
+                    <span class="menu-toggle-line"></span>
+                    <span class="menu-toggle-line"></span>
+                    <span class="menu-toggle-line"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Добро пожаловать в SweetLife</h1>
+                    <p class="hero-description">Место, где рождаются самые сладкие моменты вашей жизни</p>
+                    <a href="menu.html" class="btn btn-primary">Посмотреть меню</a>
+                </div>
+                
+                <div class="hero-image">
+                    <picture>
+                        <source srcset="img/hero-main.webp" type="image/webp">
+                        <img src="img/hero-main.jpg" alt="Интерьер кафе SweetLife" width="1200" height="400">
+                    </picture>
+                </div>
+            </div>
+        </section>
+
+        <section class="specials">
+            <div class="container">
+                <h2 class="section-title">Наши хиты</h2>
+                <p class="section-subtitle">Попробуйте самые популярные позиции нашего меню</p>
+                
+                <div class="specials-grid">
+                    <article class="special-card">
+                        <div class="card-image">
+                            <picture>
+                                <source srcset="img/dishes/tiramisu.webp" type="image/webp">
+                                <img src="img/dishes/tiramisu.jpg" alt="Тирамису классический" width="300" height="200">
+                            </picture>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Тирамису классический</h3>
+                            <p class="card-description">Нежный кофейный десерт с сыром маскарпоне</p>
+                            <div class="card-price">350 ₽</div>
+                        </div>
+                    </article>
+                    
+                    <article class="special-card">
+                        <div class="card-image">
+                            <picture>
+                                <source srcset="img/dishes/cappuccino.webp" type="image/webp">
+                                <img src="img/dishes/cappuccino.jpg" alt="Капучино авторский" width="300" height="200">
+                            </picture>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Капучино авторский</h3>
+                            <p class="card-description">Идеальное сочетание эспрессо и молочной пенки</p>
+                            <div class="card-price">280 ₽</div>
+                        </div>
+                    </article>
+                    
+                    <article class="special-card">
+                        <div class="card-image">
+                            <picture>
+                                <source srcset="img/dishes/cheesecake.webp" type="image/webp">
+                                <img src="img/dishes/cheesecake.jpg" alt="Чизкейк Нью-Йорк" width="300" height="200">
+                            </picture>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Чизкейк Нью-Йорк</h3>
+                            <p class="card-description">Классический чизкейк с ягодным соусом</p>
+                            <div class="card-price">320 ₽</div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3 class="footer-title">SweetLife Кафе</h3>
+                    <p>Ул. Кондитерская, 15</p>
+                    <p>Ежедневно 8:00-23:00</p>
+                    <p>+7 (495) 123-45-67</p>
+                </div>
+                
+                <div class="footer-social">
+                    <h4>Мы в соцсетях</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Instagram">Instagram</a>
+                        <a href="#" class="social-link" aria-label="Facebook">Facebook</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 SweetLife Кафе. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuToggle = document.querySelector('.menu-toggle');
+            const nav = document.querySelector('.nav');
+            
+            if (menuToggle && nav) {
+                menuToggle.addEventListener('click', function() {
+                    nav.classList.toggle('active');
+                    menuToggle.classList.toggle('active');
+                });
+                
+                const navLinks = document.querySelectorAll('.nav-link');
+                navLinks.forEach(link => {
+                    link.addEventListener('click', () => {
+                        nav.classList.remove('active');
+                        menuToggle.classList.remove('active');
+                    });
+                });
+            }
+        });
+    </script>
+</body>
+</html>
